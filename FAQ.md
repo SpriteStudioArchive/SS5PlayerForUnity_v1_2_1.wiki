@@ -329,5 +329,5 @@ Float の場合は不透明度や当たり半径、Bool なら反転、非表示
 - 対処方法  
 現在のところユーザー様側で対処する方法はありません。  
 しかしながら前述の理由の幾つかとトレードオフすることでドローコールを増やさない改修作業をv1.1にて予定しております。  
-対応状況は[こちら](https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/issues/32)で確認できます。  
+対応状況は[こちら](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/issues/32)で確認できます。  
  

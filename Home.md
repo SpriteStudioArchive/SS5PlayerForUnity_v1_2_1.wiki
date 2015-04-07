@@ -10,7 +10,7 @@ SpriteStudioArchiveはGithubで公開されているSpriteStudioに関連する�
 旧バージョンのドキュメントを参照するためのアーカイブアカウントです。  
 このwikiにかれてる情報は旧バージョンの内容となります。  
 ソースコードはオリジナルリポジトリのタグ（バージョン番号）から取得してください。  
-最新情報は[SpriteStudioSDK](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki)を参照してください。  
+最新情報は[SpriteStudioSDK](https://github.com/SpriteStudioArchive/SpriteStudio5-SDK/wiki)を参照してください。  
 
 
 ## はじめに
@@ -26,7 +26,7 @@ SpriteStudioArchiveはGithubで公開されているSpriteStudioに関連する�
 
 v1.2.1は1.2.0、1.1.18からアニメーションファイルの形式が変わっているため、プレイヤーを更新した場合アニメーションの再インポートが必要となりますのでご注意ください。  
 その他の変更点、注意点についてはこちらを参照してください。  
-[v1.1 から v1.2 への移行マニュアル](https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/wiki/v1.1--%E3%81%8B%E3%82%89--v1.2-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+[v1.1 から v1.2 への移行マニュアル](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/wiki/v1.1--%E3%81%8B%E3%82%89--v1.2-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 
 Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス再生の不良が起こる場合がある」ことと「一部アトリビュートを使用した場合に静的アニメーションデータを破壊するケースがある」という重篤なバグが発見されていることもあり、同バージョンを使用されてる方については、できる限り早くVer.1.2.1(Alpha-3)への移行をご検討下さいますようお願いいたします。  
 ※本症状は、Ver.1.2.0(Alpha-2)からデータの格納形式が大幅に変更された際の実装更新が原因となっていますので、Ver.1.1.18では起こりません。  
@@ -36,23 +36,23 @@ Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス�
 ※Ver.1.2.1以降も何度か再インポートが必要な場合が出てくることが想定されるため、できる限りバッチインポータなどを使用して、再インポートの手間を軽減していただくことを推奨いたします。
 
 ## <a name="different-SSPU">SSPlayer for Unity との主な違い  
-[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
+[こちらを参照してください。](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/wiki/SSPlayer-for-Unity-%E3%81%A8%E3%81%AE%E4%B8%BB%E3%81%AA%E9%81%95%E3%81%84)
 
 ## <a name="Process-To-Import">データのインポート手順
-[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
+[こちらを参照してください。](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
 
 ## <a name="Process-To-Play">アニメーションの再生
-[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F)
+[こちらを参照してください。](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F)
 
 ## ご注意
-[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
+[こちらを参照してください。](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/wiki/%E3%81%94%E6%B3%A8%E6%84%8F)
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/labels/question" target="_blank">FAQ</a>
+### <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/labels/question" target="_blank">FAQ</a>
 
 ### <a name="report_issue_bug">不具合を報告する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
 
 1. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -73,7 +73,7 @@ Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス�
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
 ### <a name="report_issue_question">質問を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
 
 1. 同じ内容の質問があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -85,7 +85,7 @@ Ver.1.2.0(Alpha-2)については、「一定条件下でのインスタンス�
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/SS5PlayerForUnity_v1_2_1/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_1/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
