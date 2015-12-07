@@ -11,6 +11,7 @@ SpriteStudioArchiveはGithubで公開されているSpriteStudioに関連する�
 このwikiにかれてる情報は旧バージョンの内容となります。  
 ソースコードはオリジナルリポジトリのタグ（バージョン番号）から取得してください。  
 最新情報は[SpriteStudioSDK](https://github.com/SpriteStudioArchive/SpriteStudio5-SDK/wiki)を参照してください。  
+一部リンクが切れている箇所がございます。ご了承ください。  
 
 
 ## はじめに
